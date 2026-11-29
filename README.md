@@ -29,13 +29,14 @@ Install these libraries using Arduino IDE Library Manager:
 
 Pin Connections
 
-OLED / SPI| ESP32 GPIO
-SCK| 18
-MISO| 19
-MOSI| 23
-DC| 16
-RESET| 5
-CS| 17
+| OLED / SPI | ESP32 GPIO |
+|---|---:|
+| SCK | 18 |
+| MISO | 19 |
+| MOSI | 23 |
+| DC | 16 |
+| RESET | 5 |
+| CS | 17 |
 
 Installation
 
