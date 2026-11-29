@@ -11,7 +11,7 @@
 // tutorials and experiments to help makers and electronics
 // enthusiasts learn and build their own projects.
 //
-// Follow GSNCREATIONS for more:
+// Follow techycodez for more:
 // ✓ ESP32 Projects
 // ✓ Arduino Projects
 // ✓ OLED Animations
