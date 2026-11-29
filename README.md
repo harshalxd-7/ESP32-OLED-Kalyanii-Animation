@@ -55,7 +55,7 @@ Files
 
 Credits
 
-Project by Harshal.
+Project by Harshal
 
 YouTube: https://youtube.com/@harshalzgaming
 
