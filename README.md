@@ -54,9 +54,9 @@ Files
 
 Credits
 
-Project by GSNCREATIONS.
+Project by Harshal.
 
-YouTube: https://www.youtube.com/@GSNcreation07
+YouTube: https://youtube.com/@harshalzgaming
 
 ---
 
